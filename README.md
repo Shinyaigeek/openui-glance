@@ -34,6 +34,7 @@ your process is alive when the user taps. So this renderer is a different shape:
 ## Run it
 
 Requirements: JDK 17, Android SDK with platform 36, an emulator or device on API 26 or later. No API key.
+Point `ANDROID_HOME` at the SDK, or write `sdk.dir=...` into `local.properties`.
 
 ```sh
 ./gradlew assembleDebug
