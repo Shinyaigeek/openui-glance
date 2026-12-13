@@ -4,6 +4,8 @@ import com.openui.lang.ActionStep
 import com.openui.lang.EvaluationContext
 import com.openui.lang.MutationResult
 import com.openui.lang.OpenUIActionPlanValue
+import com.openui.lang.OpenUIArray
+import com.openui.lang.OpenUIElement
 import com.openui.lang.OpenUIError
 import com.openui.lang.OpenUIErrorCode
 import com.openui.lang.OpenUIErrorSource
@@ -40,6 +42,17 @@ class Frame internal constructor(
     fun nodes(): Sequence<Node> = root?.let { sequenceOf(it) + it.descendants() } ?: emptySequence()
 
     fun find(key: String): Node? = nodes().firstOrNull { it.key == key }
+
+    /** How much there is to draw: every component and every value in its props counts one. */
+    val weight: Int by lazy { root?.let { weigh(it.element) } ?: 0 }
+
+    private fun weigh(value: OpenUIValue?): Int = when (value) {
+        is OpenUIElement -> 1 + value.props.keys.sumOf { weigh(value.props[it]) }
+        is OpenUIArray -> value.items.sumOf(::weigh)
+        is OpenUIObject -> value.keys.sumOf { weigh(value[it]) }
+        null -> 0
+        else -> 1
+    }
 
     companion object {
         val Empty = Frame(null, streaming = false, errors = emptyList(), loading = false, revision = 0)

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="openui_glance_ok">OK</string>
+    <string name="openui_glance_cancel">Cancel</string>
+    <string name="openui_glance_streaming">Writing…</string>
+    <string name="openui_glance_empty">Waiting for an answer</string>
+    <string name="openui_glance_close">Close</string>
+    <string name="openui_glance_cut">%1$d more blocks do not fit in a widget update</string>
+    <string name="openui_glance_more">+%1$d more</string>
+</resources>
