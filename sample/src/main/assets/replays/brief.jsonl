@@ -1,0 +1,384 @@
+{"t": 400, "text": "root "}
+{"t": 30, "text": "= Stac"}
+{"t": 25, "text": "k([he"}
+{"t": 60, "text": "ader"}
+{"t": 110, "text": ", kp"}
+{"t": 18, "text": "is,"}
+{"t": 35, "text": " ra"}
+{"t": 45, "text": "nge"}
+{"t": 30, "text": ", ch"}
+{"t": 30, "text": "art, tod"}
+{"t": 18, "text": "ay, ac"}
+{"t": 18, "text": "tio"}
+{"t": 18, "text": "ns])\nhea"}
+{"t": 110, "text": "der = Ca"}
+{"t": 30, "text": "rdH"}
+{"t": 25, "text": "eader"}
+{"t": 25, "text": "(\"Morn"}
+{"t": 110, "text": "ing "}
+{"t": 25, "text": "brief"}
+{"t": 25, "text": "\","}
+{"t": 18, "text": " \"Sun"}
+{"t": 30, "text": "da"}
+{"t": 60, "text": "y 1"}
+{"t": 60, "text": "3 "}
+{"t": 60, "text": "De"}
+{"t": 45, "text": "cember\")"}
+{"t": 45, "text": "\nkp"}
+{"t": 22, "text": "is "}
+{"t": 25, "text": "= Stac"}
+{"t": 30, "text": "k([s"}
+{"t": 35, "text": "teps,"}
+{"t": 45, "text": " s"}
+{"t": 60, "text": "leep"}
+{"t": 45, "text": ", focus]"}
+{"t": 45, "text": ", \"r"}
+{"t": 30, "text": "ow"}
+{"t": 18, "text": "\","}
+{"t": 30, "text": " \"s\")"}
+{"t": 60, "text": "\nste"}
+{"t": 30, "text": "ps "}
+{"t": 45, "text": "= Ca"}
+{"t": 60, "text": "rd(["}
+{"t": 30, "text": "Text"}
+{"t": 22, "text": "Conte"}
+{"t": 110, "text": "nt("}
+{"t": 110, "text": "\"Ste"}
+{"t": 22, "text": "ps\", "}
+{"t": 30, "text": "\"sm"}
+{"t": 110, "text": "al"}
+{"t": 30, "text": "l\"),"}
+{"t": 22, "text": " Te"}
+{"t": 110, "text": "xtC"}
+{"t": 25, "text": "onte"}
+{"t": 30, "text": "nt(\"8,41"}
+{"t": 25, "text": "2\", "}
+{"t": 45, "text": "\"lar"}
+{"t": 30, "text": "ge-"}
+{"t": 45, "text": "hea"}
+{"t": 30, "text": "vy\")])\ns"}
+{"t": 30, "text": "leep"}
+{"t": 110, "text": " = C"}
+{"t": 35, "text": "ard"}
+{"t": 45, "text": "([Tex"}
+{"t": 25, "text": "tContent"}
+{"t": 18, "text": "(\"Sle"}
+{"t": 35, "text": "ep\", \""}
+{"t": 110, "text": "sma"}
+{"t": 60, "text": "ll\")"}
+{"t": 30, "text": ", Tex"}
+{"t": 30, "text": "tCon"}
+{"t": 110, "text": "ten"}
+{"t": 22, "text": "t("}
+{"t": 110, "text": "\"7h "}
+{"t": 30, "text": "20\""}
+{"t": 110, "text": ", \""}
+{"t": 35, "text": "larg"}
+{"t": 35, "text": "e-h"}
+{"t": 30, "text": "eav"}
+{"t": 110, "text": "y\")])\n"}
+{"t": 35, "text": "$focu"}
+{"t": 110, "text": "s = 64\nf"}
+{"t": 25, "text": "ocus"}
+{"t": 30, "text": " = Card("}
+{"t": 110, "text": "[Tex"}
+{"t": 30, "text": "tCo"}
+{"t": 25, "text": "nte"}
+{"t": 30, "text": "nt(\""}
+{"t": 35, "text": "Focus\", "}
+{"t": 60, "text": "\"small"}
+{"t": 18, "text": "\")"}
+{"t": 60, "text": ", TextCo"}
+{"t": 45, "text": "ntent"}
+{"t": 35, "text": "($fo"}
+{"t": 18, "text": "cus "}
+{"t": 25, "text": "+ \"%"}
+{"t": 30, "text": "\", \""}
+{"t": 60, "text": "lar"}
+{"t": 30, "text": "ge"}
+{"t": 45, "text": "-he"}
+{"t": 22, "text": "avy\")])\n"}
+{"t": 30, "text": "$ran"}
+{"t": 45, "text": "ge ="}
+{"t": 60, "text": " \"w"}
+{"t": 30, "text": "eek\""}
+{"t": 110, "text": "\nran"}
+{"t": 18, "text": "ge = "}
+{"t": 18, "text": "Butto"}
+{"t": 35, "text": "ns("}
+{"t": 60, "text": "[But"}
+{"t": 60, "text": "ton("}
+{"t": 60, "text": "\"W"}
+{"t": 30, "text": "eek"}
+{"t": 18, "text": "\", Ac"}
+{"t": 110, "text": "tion([@S"}
+{"t": 25, "text": "et($r"}
+{"t": 18, "text": "ange,"}
+{"t": 60, "text": " \"we"}
+{"t": 25, "text": "ek\")])"}
+{"t": 35, "text": ", $ran"}
+{"t": 18, "text": "ge "}
+{"t": 110, "text": "=="}
+{"t": 18, "text": " \"w"}
+{"t": 22, "text": "eek"}
+{"t": 35, "text": "\" ? "}
+{"t": 22, "text": "\"p"}
+{"t": 30, "text": "rima"}
+{"t": 22, "text": "ry\" :"}
+{"t": 18, "text": " \"s"}
+{"t": 22, "text": "ec"}
+{"t": 35, "text": "on"}
+{"t": 25, "text": "dary\"), "}
+{"t": 30, "text": "Butto"}
+{"t": 35, "text": "n(\"M"}
+{"t": 30, "text": "on"}
+{"t": 22, "text": "th\", A"}
+{"t": 45, "text": "ction("}
+{"t": 35, "text": "[@Se"}
+{"t": 30, "text": "t($range"}
+{"t": 45, "text": ", \"m"}
+{"t": 30, "text": "onth\")"}
+{"t": 60, "text": "]),"}
+{"t": 60, "text": " $ra"}
+{"t": 35, "text": "nge ="}
+{"t": 45, "text": "= "}
+{"t": 110, "text": "\"m"}
+{"t": 60, "text": "onth"}
+{"t": 18, "text": "\" ? \"p"}
+{"t": 110, "text": "rim"}
+{"t": 60, "text": "ar"}
+{"t": 110, "text": "y\" "}
+{"t": 45, "text": ": "}
+{"t": 30, "text": "\"s"}
+{"t": 110, "text": "econda"}
+{"t": 45, "text": "ry\"), "}
+{"t": 30, "text": "Butto"}
+{"t": 18, "text": "n(\"F"}
+{"t": 25, "text": "ocu"}
+{"t": 22, "text": "s +5\","}
+{"t": 25, "text": " Ac"}
+{"t": 60, "text": "tion([@S"}
+{"t": 22, "text": "et($fo"}
+{"t": 18, "text": "cus"}
+{"t": 18, "text": ", "}
+{"t": 25, "text": "$foc"}
+{"t": 30, "text": "us "}
+{"t": 30, "text": "+ 5"}
+{"t": 30, "text": ")]),"}
+{"t": 25, "text": " \"t"}
+{"t": 30, "text": "ertia"}
+{"t": 22, "text": "ry\")"}
+{"t": 60, "text": "])\n"}
+{"t": 30, "text": "char"}
+{"t": 25, "text": "t = Ca"}
+{"t": 30, "text": "rd([C"}
+{"t": 30, "text": "ard"}
+{"t": 22, "text": "He"}
+{"t": 30, "text": "ader($"}
+{"t": 25, "text": "ra"}
+{"t": 25, "text": "nge"}
+{"t": 18, "text": " == "}
+{"t": 30, "text": "\"week"}
+{"t": 45, "text": "\" ?"}
+{"t": 45, "text": " \"St"}
+{"t": 25, "text": "eps"}
+{"t": 30, "text": " thi"}
+{"t": 60, "text": "s week"}
+{"t": 22, "text": "\" : "}
+{"t": 30, "text": "\"Ste"}
+{"t": 30, "text": "ps "}
+{"t": 45, "text": "this"}
+{"t": 25, "text": " month"}
+{"t": 18, "text": "\"), "}
+{"t": 30, "text": "$ra"}
+{"t": 35, "text": "nge =="}
+{"t": 30, "text": " \"wee"}
+{"t": 60, "text": "k\" "}
+{"t": 25, "text": "? we"}
+{"t": 35, "text": "ek : mon"}
+{"t": 18, "text": "th])"}
+{"t": 25, "text": "\nwe"}
+{"t": 18, "text": "ek "}
+{"t": 30, "text": "= Ba"}
+{"t": 30, "text": "rCh"}
+{"t": 45, "text": "art([\"Mo"}
+{"t": 45, "text": "n\""}
+{"t": 18, "text": ", \""}
+{"t": 110, "text": "Tue\", "}
+{"t": 30, "text": "\"Wed"}
+{"t": 25, "text": "\","}
+{"t": 25, "text": " \"Th"}
+{"t": 110, "text": "u\", "}
+{"t": 30, "text": "\"Fri"}
+{"t": 60, "text": "\", \"S"}
+{"t": 110, "text": "at\", \"Su"}
+{"t": 35, "text": "n\"], "}
+{"t": 110, "text": "[Ser"}
+{"t": 30, "text": "ies"}
+{"t": 18, "text": "(\"Ste"}
+{"t": 25, "text": "ps\", [62"}
+{"t": 22, "text": "00"}
+{"t": 30, "text": ", "}
+{"t": 60, "text": "7400,"}
+{"t": 18, "text": " 51"}
+{"t": 25, "text": "00, "}
+{"t": 25, "text": "980"}
+{"t": 25, "text": "0, 83"}
+{"t": 25, "text": "00, "}
+{"t": 25, "text": "1210"}
+{"t": 110, "text": "0, 8"}
+{"t": 22, "text": "412]"}
+{"t": 45, "text": ")])\nmo"}
+{"t": 30, "text": "nth"}
+{"t": 110, "text": " = Li"}
+{"t": 30, "text": "ne"}
+{"t": 45, "text": "Char"}
+{"t": 25, "text": "t([\""}
+{"t": 110, "text": "W1\""}
+{"t": 110, "text": ", \""}
+{"t": 30, "text": "W2\""}
+{"t": 18, "text": ", \"W3"}
+{"t": 45, "text": "\", \""}
+{"t": 25, "text": "W4\"], [S"}
+{"t": 110, "text": "erie"}
+{"t": 110, "text": "s(\"Ste"}
+{"t": 22, "text": "ps\","}
+{"t": 45, "text": " [48"}
+{"t": 60, "text": "200,"}
+{"t": 25, "text": " 51"}
+{"t": 30, "text": "900, "}
+{"t": 60, "text": "441"}
+{"t": 35, "text": "00, "}
+{"t": 45, "text": "57300]),"}
+{"t": 18, "text": " S"}
+{"t": 30, "text": "eri"}
+{"t": 18, "text": "es(\""}
+{"t": 35, "text": "Goal\", ["}
+{"t": 35, "text": "49"}
+{"t": 35, "text": "00"}
+{"t": 35, "text": "0, "}
+{"t": 110, "text": "49000,"}
+{"t": 30, "text": " 49000"}
+{"t": 110, "text": ", 490"}
+{"t": 45, "text": "00])"}
+{"t": 30, "text": "], \""}
+{"t": 18, "text": "na"}
+{"t": 45, "text": "tura"}
+{"t": 18, "text": "l\")"}
+{"t": 110, "text": "\n$d"}
+{"t": 30, "text": "one ="}
+{"t": 45, "text": " {ship"}
+{"t": 22, "text": ": tru"}
+{"t": 35, "text": "e}"}
+{"t": 18, "text": "\ntod"}
+{"t": 110, "text": "ay = Car"}
+{"t": 18, "text": "d("}
+{"t": 45, "text": "[Ca"}
+{"t": 45, "text": "rdHead"}
+{"t": 18, "text": "er"}
+{"t": 110, "text": "(\"T"}
+{"t": 35, "text": "oday\""}
+{"t": 45, "text": ", $don"}
+{"t": 45, "text": "e.shi"}
+{"t": 22, "text": "p && "}
+{"t": 110, "text": "$d"}
+{"t": 30, "text": "one.dent"}
+{"t": 60, "text": "ist ? "}
+{"t": 18, "text": "\"All"}
+{"t": 60, "text": " done"}
+{"t": 45, "text": "\" : "}
+{"t": 110, "text": "\"Stil"}
+{"t": 30, "text": "l open\")"}
+{"t": 30, "text": ", CheckB"}
+{"t": 35, "text": "oxGroup("}
+{"t": 30, "text": "\"tod"}
+{"t": 45, "text": "ay\", [Ch"}
+{"t": 110, "text": "eck"}
+{"t": 35, "text": "Box"}
+{"t": 30, "text": "Item(\"Ca"}
+{"t": 30, "text": "ll the"}
+{"t": 30, "text": " dentist"}
+{"t": 22, "text": "\", \""}
+{"t": 110, "text": "\","}
+{"t": 30, "text": " \"dent"}
+{"t": 110, "text": "is"}
+{"t": 18, "text": "t\")"}
+{"t": 25, "text": ", Chec"}
+{"t": 35, "text": "kBo"}
+{"t": 60, "text": "xI"}
+{"t": 18, "text": "tem("}
+{"t": 60, "text": "\"Sh"}
+{"t": 22, "text": "ip "}
+{"t": 22, "text": "the widg"}
+{"t": 30, "text": "et r"}
+{"t": 110, "text": "end"}
+{"t": 22, "text": "erer"}
+{"t": 18, "text": "\","}
+{"t": 35, "text": " \"Bur"}
+{"t": 60, "text": "n The "}
+{"t": 22, "text": "Cha"}
+{"t": 30, "text": "t\""}
+{"t": 25, "text": ", \""}
+{"t": 30, "text": "shi"}
+{"t": 30, "text": "p\")"}
+{"t": 60, "text": "], "}
+{"t": 45, "text": "nul"}
+{"t": 45, "text": "l, $done"}
+{"t": 30, "text": ")])\na"}
+{"t": 22, "text": "cti"}
+{"t": 110, "text": "on"}
+{"t": 25, "text": "s ="}
+{"t": 30, "text": " But"}
+{"t": 110, "text": "tons([Bu"}
+{"t": 35, "text": "tton("}
+{"t": 60, "text": "\"Add "}
+{"t": 22, "text": "a task\","}
+{"t": 22, "text": " A"}
+{"t": 30, "text": "cti"}
+{"t": 22, "text": "on([@ToA"}
+{"t": 30, "text": "ssis"}
+{"t": 18, "text": "tant(\"Ad"}
+{"t": 45, "text": "d "}
+{"t": 30, "text": "a t"}
+{"t": 45, "text": "ask\""}
+{"t": 25, "text": ")])"}
+{"t": 45, "text": ", "}
+{"t": 30, "text": "\"se"}
+{"t": 25, "text": "co"}
+{"t": 30, "text": "ndary\"),"}
+{"t": 18, "text": " Butto"}
+{"t": 25, "text": "n(\""}
+{"t": 45, "text": "Tour"}
+{"t": 30, "text": "\", A"}
+{"t": 60, "text": "ctio"}
+{"t": 110, "text": "n([@T"}
+{"t": 60, "text": "oAss"}
+{"t": 60, "text": "ista"}
+{"t": 45, "text": "nt("}
+{"t": 60, "text": "\"Com"}
+{"t": 22, "text": "po"}
+{"t": 25, "text": "nen"}
+{"t": 110, "text": "t to"}
+{"t": 45, "text": "ur\")]), "}
+{"t": 60, "text": "\"tert"}
+{"t": 25, "text": "ia"}
+{"t": 60, "text": "ry\")"}
+{"t": 60, "text": ", Bu"}
+{"t": 60, "text": "tton"}
+{"t": 45, "text": "(\"Docs\","}
+{"t": 45, "text": " Act"}
+{"t": 22, "text": "ion"}
+{"t": 22, "text": "([@O"}
+{"t": 110, "text": "pen"}
+{"t": 45, "text": "Ur"}
+{"t": 22, "text": "l(\"ht"}
+{"t": 25, "text": "tps:"}
+{"t": 45, "text": "//w"}
+{"t": 30, "text": "ww"}
+{"t": 22, "text": ".openu"}
+{"t": 22, "text": "i.com\")]"}
+{"t": 30, "text": "), \"t"}
+{"t": 45, "text": "ertia"}
+{"t": 18, "text": "ry\""}
+{"t": 30, "text": ")])"}
+{"t": 18, "text": "\n"}

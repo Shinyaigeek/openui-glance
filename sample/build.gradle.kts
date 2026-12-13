@@ -22,4 +22,11 @@ android {
 dependencies {
     implementation(project(":openui-glance"))
     implementation("androidx.work:work-runtime-ktx:2.11.2")
+    testImplementation("junit:junit:4.13.2")
+}
+
+kotlin {
+    compilerOptions {
+        optIn.add("com.openui.lang.OpenUIInternalApi")
+    }
 }

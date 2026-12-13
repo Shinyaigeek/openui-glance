@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OpenUI Glance</string>
+    <string name="widget_name">OpenUI answer</string>
+    <string name="widget_description">An answer written in OpenUI Lang, drawn as it streams.</string>
+</resources>

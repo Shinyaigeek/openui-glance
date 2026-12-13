@@ -1,0 +1,15 @@
+root = Stack([header, kpis, range, chart, today, actions])
+header = CardHeader("Morning brief", "Sunday 13 December")
+kpis = Stack([steps, sleep, focus], "row", "s")
+steps = Card([TextContent("Steps", "small"), TextContent("8,412", "large-heavy")])
+sleep = Card([TextContent("Sleep", "small"), TextContent("7h 20", "large-heavy")])
+$focus = 64
+focus = Card([TextContent("Focus", "small"), TextContent($focus + "%", "large-heavy")])
+$range = "week"
+range = Buttons([Button("Week", Action([@Set($range, "week")]), $range == "week" ? "primary" : "secondary"), Button("Month", Action([@Set($range, "month")]), $range == "month" ? "primary" : "secondary"), Button("Focus +5", Action([@Set($focus, $focus + 5)]), "tertiary")])
+chart = Card([CardHeader($range == "week" ? "Steps this week" : "Steps this month"), $range == "week" ? week : month])
+week = BarChart(["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], [Series("Steps", [6200, 7400, 5100, 9800, 8300, 12100, 8412])])
+month = LineChart(["W1", "W2", "W3", "W4"], [Series("Steps", [48200, 51900, 44100, 57300]), Series("Goal", [49000, 49000, 49000, 49000])], "natural")
+$done = {ship: true}
+today = Card([CardHeader("Today", $done.ship && $done.dentist ? "All done" : "Still open"), CheckBoxGroup("today", [CheckBoxItem("Call the dentist", "", "dentist"), CheckBoxItem("Ship the widget renderer", "Burn The Chat", "ship")], null, $done)])
+actions = Buttons([Button("Add a task", Action([@ToAssistant("Add a task")]), "secondary"), Button("Tour", Action([@ToAssistant("Component tour")]), "tertiary"), Button("Docs", Action([@OpenUrl("https://www.openui.com")]), "tertiary")])
