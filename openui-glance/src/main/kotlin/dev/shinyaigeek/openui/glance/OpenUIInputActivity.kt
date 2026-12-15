@@ -18,7 +18,8 @@ import com.openui.lang.OpenUIValue
 import dev.shinyaigeek.openui.glance.runtime.Interaction
 import kotlinx.coroutines.MainScope
 import kotlinx.coroutines.launch
-import java.time.LocalDate
+import java.util.Calendar
+import java.util.Locale
 
 /** What to ask the person for, when a widget cannot ask it in place. */
 sealed interface InputRequest {
@@ -104,16 +105,19 @@ class OpenUIInputActivity : Activity() {
             .show()
     }
 
-    private fun date(title: String?, range: Boolean, from: LocalDate? = null) {
-        val start = from ?: runCatching { LocalDate.parse(intent.getStringExtra(Current)) }.getOrNull() ?: LocalDate.now()
+    private fun date(title: String?, range: Boolean, from: String? = null) {
+        // ISO dates by hand rather than java.time, which needs API 26 or desugaring in every app that uses this.
+        val start = (from ?: intent.getStringExtra(Current))?.let(IsoDate::matchEntire)?.destructured
+            ?.let { (y, m, d) -> Triple(y.toInt(), m.toInt() - 1, d.toInt()) }
+            ?: Calendar.getInstance().let { Triple(it.get(Calendar.YEAR), it.get(Calendar.MONTH), it.get(Calendar.DAY_OF_MONTH)) }
         DatePickerDialog(this, dialogTheme, { _, y, m, d ->
-            val picked = LocalDate.of(y, m + 1, d)
+            val picked = String.format(Locale.ROOT, "%04d-%02d-%02d", y, m + 1, d)
             when {
-                !range -> answer(OpenUIValue.of(picked.toString()))
+                !range -> answer(OpenUIValue.of(picked))
                 from == null -> date(title, true, picked)
-                else -> answer(OpenUIObject.of("from" to OpenUIValue.of(minOf(from, picked).toString()), "to" to OpenUIValue.of(maxOf(from, picked).toString())))
+                else -> answer(OpenUIObject.of("from" to OpenUIValue.of(minOf(from, picked)), "to" to OpenUIValue.of(maxOf(from, picked))))
             }
-        }, start.year, start.monthValue - 1, start.dayOfMonth).apply {
+        }, start.first, start.second, start.third).apply {
             setTitle(title)
             setOnCancelListener { finish() }
         }.show()
@@ -143,6 +147,7 @@ class OpenUIInputActivity : Activity() {
         private const val Widget = "widget"
         private const val AppWidgetId = "appWidgetId"
         private const val NodeKey = "node"
+        private val IsoDate = Regex("""(\d{4})-(\d{2})-(\d{2})""")
 
         fun intent(context: Context, widget: Class<*>, appWidgetId: Int, node: String, request: InputRequest): Intent =
             Intent(context, OpenUIInputActivity::class.java).apply {
