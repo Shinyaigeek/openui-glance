@@ -33,7 +33,8 @@ your process is alive when the user taps. So this renderer is a different shape:
 
 ## Run it
 
-Requirements: JDK 17, Android SDK with platform 36, an emulator or device on API 26 or later. No API key.
+Requirements: JDK 17, Android SDK with platform 36, an emulator or device on API 26 or later for the
+sample (the library itself needs 24). No API key.
 Point `ANDROID_HOME` at the SDK, or write `sdk.dir=...` into `local.properties`.
 
 ```sh
@@ -83,6 +84,34 @@ stream.finish()
 
 `stream.received()` returns what is already saved, so a worker that is restarted can resume by prefix.
 `OpenUIGlanceLibrary(specJson, components)` replaces or extends the component set.
+
+### Add it to an app
+
+The module is included from a checkout, not published. In `settings.gradle`:
+
+```groovy
+include ':openui-glance'
+project(':openui-glance').projectDir = new File('<checkout>/openui-glance')
+```
+
+The module applies the Compose compiler plugin by id, so the app's build must provide it at the same
+version as its Kotlin plugin. With plugins on the root `buildscript` classpath, as in a Tauri Android
+project:
+
+```kotlin
+classpath("org.jetbrains.kotlin:compose-compiler-gradle-plugin:<the Kotlin plugin's version>")
+```
+
+Then `implementation(project(":openui-glance"))` in the app. The app itself does not need the Compose
+compiler unless it overrides the widget's `Empty()`. Nothing else is required: the module applies the
+Kotlin plugin itself when `android.builtInKotlin=false`, emits Java 8 bytecode, and runs on minSdk 24.
+Its consumer R8 rules keep the widget subclass and the tap callback.
+
+Kotlin versions. `com.openui:openui-lang:1.3.0` carries Kotlin 2.4 metadata and pulls `kotlin-stdlib`
+2.4. With a Kotlin plugin older than 2.3 the module adds `-Xskip-metadata-version-check` to its own
+compile, and the app's Kotlin compile needs the same flag. `tools/consumer-build.sh` builds a throwaway
+app of that shape (AGP 9.3.1, Kotlin 2.2.10, Gradle 9.6.1, app on JVM 1.8, R8 on release) around this
+checkout and checks the minified release APK.
 
 ## Conformance
 
@@ -231,7 +260,7 @@ line "the chat window was the launcher all along".
 - `openui-glance/` is the library. `runtime/` is the headless session, `components/` the Glance drawings,
   `internal/FrameBudget.kt` the parcel guard.
 - `sample/` is the app with the widget, the replays, and the debug-only probes.
-- `tools/` has the replay cutter and the adb helpers used for the checks above.
+- `tools/` has the replay cutter, the adb helpers used for the checks above, and `consumer-build.sh`.
 
 ## Licence
 
