@@ -42,7 +42,8 @@ class OpenUIGlanceLibrary(
     companion object {
         /** OpenUI's default library (`openuiLibrary` of @openuidev/react-ui, 54 components), drawn with Glance. */
         val Default: OpenUIGlanceLibrary by lazy {
-            val spec = OpenUIGlanceLibrary::class.java.getResource("openui-library.spec.json")!!.readText()
+            // An absolute path: R8 may move this class to another package, and a relative one follows it.
+            val spec = OpenUIGlanceLibrary::class.java.getResource("/dev/shinyaigeek/openui/glance/openui-library.spec.json")!!.readText()
             OpenUIGlanceLibrary(spec, DefaultComponents)
         }
     }
